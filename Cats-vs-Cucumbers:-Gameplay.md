@@ -14,12 +14,13 @@
 O jogo possui apenas uma tela em suas diferentes fases. O personagem (o gato) se posiciona de forma oposta ao seu obstáculos (pepinos) como em um space shooter onde os obstáculos se movem graduamente em sua direção. 
 
 ## Descrição de comportamentos
+
 ### Player (Gato)
 O jogador poderá mover o gato no sentido vertical para desviá-lo dos obstáculos. O gato flutua sob a ação de um jet-pack, que consome combustível durante o seu uso na movimentação (Apenas durante a movimentação). O combustível pode ser readiquirido caso o jogador deseje contínuar movimentando o gato, através da destruição de obstáculos específicos (Asteróides).
-O jogador pode disparar tiros de bolas de pelo pela boca do gato para poder destruir os obstáculos ou adquirir recursos/recompensas. O gato inicia o jogo com 3 vidas, mas possuí 7 slots que poderão ser preenchidos ao longo do jogo. Vidas são adquiridas de acordo com a destruição de um tipo específico de asteróide.
+O jogador pode disparar tiros de bolas de pelo pela boca do gato para poder destruir os obstáculos ou adquirir recursos/recompensas. Isso é feito com um método `click and drag`, clicando no gato e puchando o mouse para a direção em que as bolas devem ser disparadas. O gato inicia o jogo com 3 vidas, mas possuí 7 slots que poderão ser preenchidos ao longo do jogo. Vidas são adquiridas de acordo com a destruição de um tipo específico de asteróide.
 
 ###  Bolas de pelos
-As bolas de pelos ricocheteam nos obstáculos, que são distruídos com um número variável de colisões. O número de bolas de pelos atiradas pelo gato podem variar de acordo com a fase e com as recompensas que o jogador adiquirir.
+As bolas de pelos ricocheteam nos obstáculos ao serem disparadas. Os obstáculos são destruídos com um número variável de colisões. O número de bolas de pelos atiradas pelo gato podem variar de acordo com a fase e com as recompensas que o jogador adiquirir.
 
 ### Pepinos
 Os pepinos aparecem de forma aleatória na tela e se movimentam de forma gradual em direção ao gato (Como em tetris). Cada pepino possúi um número em seu sprite. O número representa a quantidades de colisões que o pepinos suportam antes de sua destruição. Eles de apresentam em variadas posições, o que muda a direção das bolas de pelos quando ricocheteam. Ao serem destrídos os pepinos geram pontos para o jogador.
@@ -43,5 +44,14 @@ O jogador deve também gerenciar o seu combustível e a suas vidas.
 - Caso o combustível do jogador acabe, o gato não poderá se mover para desviar dos obstáculos.
 - Caso o número de vidas do jogador zere. O jogo acaba.
 
+## Recompensas
+
+Destruíndo asteróides:
+- Vida
+- Combustível
+- Aumento no Número de bolas
+
+Destruíndo pepinos:
+- Pontos
 
 
