@@ -16,18 +16,18 @@ O jogo possui apenas uma tela em suas diferentes fases. O personagem (o gato) se
 
 ## Descrição de comportamentos :grimacing: 
 
-### Player (Gato) :cat2: 
+### Player (Gato) :cat2: [4 Slots]
 O jogador poderá mover o gato no sentido vertical para desviá-lo dos obstáculos. O gato flutua sob a ação de um jet-pack, que consome combustível durante o seu uso na movimentação (Apenas durante a movimentação). O combustível pode ser readiquirido caso o jogador deseje contínuar movimentando o gato, através da destruição de obstáculos específicos (Asteróides).
 O jogador pode disparar tiros de bolas de pelo pela boca do gato para poder destruir os obstáculos ou adquirir recursos/recompensas. Isso é feito com um método `click and drag`, clicando no gato e puchando o mouse para a direção em que as bolas devem ser disparadas. O gato inicia o jogo com 3 vidas, mas possuí 7 slots que poderão ser preenchidos ao longo do jogo. Vidas são adquiridas de acordo com a destruição de um tipo específico de asteróide.
 
-###  Bolas de pelos :tennis: 
+###  Bolas de pelos :tennis: [1 Slot]
 As bolas de pelos ricocheteam nos obstáculos ao serem disparadas. Os obstáculos são destruídos com um número variável de colisões. O número de bolas de pelos atiradas pelo gato podem variar de acordo com a fase e com as recompensas que o jogador adiquirir.
 
-### Pepinos :eggplant: 
+### Pepinos :eggplant: [2 Slots]
 Os pepinos aparecem de forma aleatória na tela e se movimentam de forma gradual em direção ao gato (Como em tetris). Cada pepino possúi um número em seu sprite. O número representa a quantidades de colisões que o pepinos suportam antes de sua destruição. Eles de apresentam em variadas posições, o que muda a direção das bolas de pelos quando ricocheteam. Ao serem destrídos os pepinos geram pontos para o jogador.
 
-### Asteróides :full_moon: 
-Asteróides são mais lentos que pepinos, porém mais difíceis de serem destruídos. O asteróides geram dois tipos de recompensa: Aumento no número de bolas de pelo do gato ou vida. 
+### Asteróides :full_moon: [4 Slots]
+Asteróides são mais lentos que pepinos, porém mais difíceis de serem destruídos. O asteróides geram dois tipos de recompensa: Aumento no número de bolas de pelo, combustível e vida. 
 
 ## Objetivos :checkered_flag: 
 O objetivo do jogo é alcancar a maior pontuação. O jogador deve desviar o gato dos obstáculos e destruí-los:
