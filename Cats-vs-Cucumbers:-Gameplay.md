@@ -34,6 +34,7 @@ O objetivo do jogo é alcancar a maior pontuação. O jogador deve desviar o gat
 
 - 1 Pepino = 10 pontos,
 - 1 Asteróide = 50 pontos + Recompensa/Recurso
+
 O jogador deve também gerenciar o seu combustível e a suas vidas.
 
 ### Casos de sucesso :white_check_mark: 
