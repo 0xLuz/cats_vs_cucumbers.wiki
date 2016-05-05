@@ -8,7 +8,7 @@
 - **Público alvo:** Infanto-juvenil.
 - **Outras características:** Single screen, landscape, pc game
 
-## Descrição do cenário :bike: 
+## Descrição do cenário :rocket: 
 
 ![Scenary](http://i.imgur.com/D7HLZ3x.jpg?1)
 
@@ -57,4 +57,7 @@ Destruíndo asteróides:
 Destruíndo pepinos:
 - Pontos :+1: 
 
+## Evolução de Fases :runner: 
+
+De acordo com o avanço do jogador o número de pepinos aumentam e também sua resistência. Aumentando a necessidade de gerência e controle do jogador para terminar o jogo
 
