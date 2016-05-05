@@ -1,0 +1,3 @@
+- [Cronograma](https://paper.dropbox.com/doc/Game-Dev-Schedule--mvn6o1ezSd98oPmxYT0ih)
+- [História]()
+- [Gameplay]()
