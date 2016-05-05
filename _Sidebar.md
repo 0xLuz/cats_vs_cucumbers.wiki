@@ -2,5 +2,5 @@
   - [GDD](https://github.com/JoabMendes/cats_vs_cucumbers/wiki/GDD:-Cats-vc-Cucumbers)
      - [Cronograma](https://paper.dropbox.com/doc/Game-Dev-Schedule--mvn6o1ezSd98oPmxYT0ih)
      - [História](https://github.com/JoabMendes/cats_vs_cucumbers/wiki/Cats-vs-Cucumbers:-Hist%C3%B3ria)
-     - [Gameplay]()
+     - [Gameplay](https://github.com/JoabMendes/cats_vs_cucumbers/wiki/Cats-vs-Cucumbers:-Gameplay)
   - [Game Tutorial]()
