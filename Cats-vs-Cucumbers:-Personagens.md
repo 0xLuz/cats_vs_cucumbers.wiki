@@ -7,4 +7,6 @@ Bob é o personagem principal do jogo e tem a possibilidade de ser controlado pe
 
 
 ## Cucumber-soldier (Pepino)
-![cucumber](https://trello-attachments.s3.amazonaws.com/57278c108a6ff63e1b615266/600x960/a6da5a4f1ef28a039ca3b142371a082f/cucumber.png)
+![cucumber](https://trello-attachments.s3.amazonaws.com/57278c108a6ff63e1b615266/300x480/e3213236038e289ddbc37c0f33f2a927/cucumber_(copy).png)
+
+O cucumber-soldier é a classe principal de soldados do Rei Cucumber. E seu maior desejo é alcançar a terra para plantar sua semente malígna. A filosofia dessa classe de soldado é que uma boa defesa é sempre o melhor ataque, por isso eles apresentam uma incrível resistência a diversos tipos de ataque. Agora eles estão engajados em cumprir a sua última missão: **INVADIR A TERRA**. 
