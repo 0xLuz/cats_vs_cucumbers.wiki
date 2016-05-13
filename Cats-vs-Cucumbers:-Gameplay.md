@@ -1,7 +1,7 @@
 ## Classificação do jogo 
 
 - **Dimensionalidade:** 2D
-- **Ponto de Vista:** Primeira Pessoa
+- **Ponto de Vista:** Terceira pessoa.
 - **Número de jogadores:** Single player
 - **Gênero:** Shooter/Puzze
 - **Controles**: Computer keyboard and mouse 
