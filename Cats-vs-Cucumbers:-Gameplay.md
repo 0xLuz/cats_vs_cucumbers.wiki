@@ -18,7 +18,7 @@ O jogo possui apenas uma tela em suas diferentes fases. O personagem (o gato) se
 
 ### Player (Gato) :cat2: [4 Slots]
 O jogador poderá mover o gato no sentido vertical para desviá-lo dos obstáculos. O gato flutua sob a ação de um jet-pack, que consome combustível durante o seu uso na movimentação (Apenas durante a movimentação). O combustível pode ser readiquirido caso o jogador deseje contínuar movimentando o gato, através da destruição de obstáculos específicos (Asteróides).
-O jogador pode disparar tiros de bolas de pelo pela boca do gato para poder destruir os obstáculos ou adquirir recursos/recompensas. Isso é feito com um método `click and drag`, clicando no gato e puchando o mouse para a direção em que as bolas devem ser disparadas. O gato inicia o jogo com 3 vidas, mas possuí 7 slots que poderão ser preenchidos ao longo do jogo. Vidas são adquiridas de acordo com a destruição de um tipo específico de asteróide.
+O jogador pode disparar tiros de bolas de pelo pela boca do gato para poder destruir os obstáculos ou adquirir recursos/recompensas. Isso é feito com um método `click and drag`, clicando no gato e puchando o mouse para a direção contrária em que as bolas devem ser disparadas. O gato inicia o jogo com 3 vidas, mas possuí 7 slots que poderão ser preenchidos ao longo do jogo. Vidas são adquiridas de acordo com a destruição de um tipo específico de asteróide.
 
 ###  Bolas de pelos :tennis: [1 Slot]
 As bolas de pelos ricocheteam nos obstáculos ao serem disparadas. Os obstáculos são destruídos com um número variável de colisões. O número de bolas de pelos atiradas pelo gato podem variar de acordo com a fase e com as recompensas que o jogador adiquirir.
