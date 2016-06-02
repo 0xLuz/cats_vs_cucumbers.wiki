@@ -1,4 +1,12 @@
-Esta página contém os tópicos do design do jogo.
+#Game Design Document
+
+##Autores:
+
+- Joabe Mendes
+- Mannuel Victor
+- Mateus Pinheiro
+
+##Tópicos:
 
 - [Cronograma](https://paper.dropbox.com/doc/Game-Dev-Schedule--mvn6o1ezSd98oPmxYT0ih)
 - [História](https://github.com/JoabMendes/cats_vs_cucumbers/wiki/Cats-vs-Cucumbers:-Hist%C3%B3ria)
