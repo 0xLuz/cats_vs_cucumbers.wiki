@@ -4,5 +4,5 @@
      - [História](https://github.com/JoabMendes/cats_vs_cucumbers/wiki/Cats-vs-Cucumbers:-Hist%C3%B3ria)
      - [Gameplay](https://github.com/JoabMendes/cats_vs_cucumbers/wiki/Cats-vs-Cucumbers:-Gameplay)
      - [Personagens](https://github.com/JoabMendes/cats_vs_cucumbers/wiki/Cats-vs-Cucumbers:-Personagens)
-     - [Constroles](https://github.com/JoabMendes/cats_vs_cucumbers/wiki/Cats-vs-Cucumbers:-Controlers)
+     - [Controles](https://github.com/JoabMendes/cats_vs_cucumbers/wiki/Cats-vs-Cucumbers:-Controlers)
   - [Game Tutorial]()
