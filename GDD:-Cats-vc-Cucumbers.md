@@ -12,7 +12,7 @@
 - [História](https://github.com/JoabMendes/cats_vs_cucumbers/wiki/Cats-vs-Cucumbers:-Hist%C3%B3ria)
 - [Gameplay](https://github.com/JoabMendes/cats_vs_cucumbers/wiki/Cats-vs-Cucumbers:-Gameplay)
 - [Personagens](https://github.com/JoabMendes/cats_vs_cucumbers/wiki/Cats-vs-Cucumbers:-Personagens)
-- [Controles]()
+- [Controles](https://github.com/JoabMendes/cats_vs_cucumbers/wiki/Cats-vs-Cucumbers:-Controlers)
 - [Câmera]()
 - [Universo do Jogo]()
 - [Inimigos]()
