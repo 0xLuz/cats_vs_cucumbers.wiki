@@ -3,7 +3,7 @@
      - [Cronograma](https://paper.dropbox.com/doc/Game-Dev-Schedule--mvn6o1ezSd98oPmxYT0ih)
      - [História](https://github.com/JoabMendes/cats_vs_cucumbers/wiki/Cats-vs-Cucumbers:-Hist%C3%B3ria)
      - [Gameplay](https://github.com/JoabMendes/cats_vs_cucumbers/wiki/Cats-vs-Cucumbers:-Gameplay)
-     - [Personagens](https://github.com/JoabMendes/cats_vs_cucumbers/wiki/Cats-vs-Cucumbers:-Personagens)
+     - [Personagens](https://github.com/JoabMendes/cats_vs_cucumbers/wiki/Cats-vs-Cucumbers:-Personagens-e-Objetos)
      - [Controles](https://github.com/JoabMendes/cats_vs_cucumbers/wiki/Cats-vs-Cucumbers:-Controlers)
      - [Câmera](https://github.com/JoabMendes/cats_vs_cucumbers/wiki/Cats-vs-Cucumbers:-C%C3%A2mera)
      - [Universo do jogo](https://github.com/JoabMendes/cats_vs_cucumbers/wiki/Cats-vs-Cucumbers:-O-Universo-do-jogo)
