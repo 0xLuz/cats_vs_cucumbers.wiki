@@ -20,4 +20,4 @@ O cucumber-soldier é a classe principal de soldados do Rei Cucumber. E seu maio
    Os pepinos aparecem de forma aleatória na posição oposta a do gato (lado direito do cenário) e se movem em     velocidade constante ou variada dependendo da fase do jogo. Os pepinos possuem uma registência (número exibidos nos sprites) e a registência diminui conforme eles são atingidos pelas bolas de pelo. Enquanto eles possuem resistência eles refletem as bolas de pelos.
 
 ## Asteróide
-![asteroide](http://pre08.deviantart.net/c501/th/pre/i/2013/130/f/0/asteroid_stock_3_by_fimar-d64qqfu.png)
+![asteroide](http://i.imgur.com/Cru4OMY.jpg?1)
