@@ -9,7 +9,7 @@ Bob é o personagem principal do jogo e tem a possibilidade de ser controlado pe
    No jogo o gato estará flutuando constantemente e poderá se movimentar com o uso jetpack.
    - **Mover para cima**: Caso o jogador deseje o gato se move para direção superior até o limite do cenário.
    - **Mover para baixo**: Caso o jogador deseje o gato se move para direção inferior até o limite do cenário.
-   - **Atacar**: O gato pode atacar os pepinos inimigos ou asteróides cospindo bolas de pelo.
+   - **Atacar**: O gato pode atacar os pepinos inimigos ou asteróides cospindo bolas de pelo. O número de bolas de pelos podem variar conforme recompensas forem encontradas.
 
 ## Cucumber-soldier (Pepino)
 ![cucumber](https://trello-attachments.s3.amazonaws.com/57278c108a6ff63e1b615266/300x480/e3213236038e289ddbc37c0f33f2a927/cucumber_(copy).png)
@@ -21,3 +21,12 @@ O cucumber-soldier é a classe principal de soldados do Rei Cucumber. E seu maio
 
 ## Asteróide
 ![asteroide](http://i.imgur.com/Cru4OMY.jpg?1)
+
+Os asteróide é um dos obstáculos do gato, eles podem atrapalhar na destruição dos pepinos durante a guerra no espaço. Mas podem guardar surpresas. (Combustível, Vida, Alteração no número de bolas atiradas).
+
+### Movimentação e comportamento:
+
+Os ateróides aparecem de forma aleatória no cenário e se movem em direções constantes. Os ateróides podem impedir as as bolas de pelos de atingirem os pepinos.
+
+
+
