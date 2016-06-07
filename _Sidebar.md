@@ -5,4 +5,5 @@
      - [Gameplay](https://github.com/JoabMendes/cats_vs_cucumbers/wiki/Cats-vs-Cucumbers:-Gameplay)
      - [Personagens](https://github.com/JoabMendes/cats_vs_cucumbers/wiki/Cats-vs-Cucumbers:-Personagens)
      - [Controles](https://github.com/JoabMendes/cats_vs_cucumbers/wiki/Cats-vs-Cucumbers:-Controlers)
+     - [Câmera](https://github.com/JoabMendes/cats_vs_cucumbers/wiki/Cats-vs-Cucumbers:-C%C3%A2mera)
   - [Game Tutorial]()
