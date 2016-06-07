@@ -5,3 +5,5 @@ E uma guerra entre essas duas raças, os gatos venceram dissipando um elemento p
 ![story](http://i.imgur.com/YZIkeRQ.jpg?1)
 
 Porém, recentemente um nova ameaça de pepinos alienígenas deseja tomar a terra dos gatos e dos humanos. Mas eles ainda desconhecem todo o poder dos seus inimigos felinos…
+
+![cat attack](http://i.imgur.com/qfVhht8.png)
