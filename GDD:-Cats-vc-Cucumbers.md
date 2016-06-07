@@ -11,7 +11,7 @@
 
 - [História](https://github.com/JoabMendes/cats_vs_cucumbers/wiki/Cats-vs-Cucumbers:-Hist%C3%B3ria)
 - [Gameplay](https://github.com/JoabMendes/cats_vs_cucumbers/wiki/Cats-vs-Cucumbers:-Gameplay)
-- [Personagens](https://github.com/JoabMendes/cats_vs_cucumbers/wiki/Cats-vs-Cucumbers:-Personagens)
+- [Personagens e Objetos](https://github.com/JoabMendes/cats_vs_cucumbers/wiki/Cats-vs-Cucumbers:-Personagens-e-Objetos)
 - [Controles](https://github.com/JoabMendes/cats_vs_cucumbers/wiki/Cats-vs-Cucumbers:-Controlers)
 - [Câmera](https://github.com/JoabMendes/cats_vs_cucumbers/wiki/Cats-vs-Cucumbers:-C%C3%A2mera)
 - [Universo do Jogo](https://github.com/JoabMendes/cats_vs_cucumbers/wiki/Cats-vs-Cucumbers:-O-Universo-do-jogo)
