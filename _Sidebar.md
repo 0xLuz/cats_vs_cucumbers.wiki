@@ -7,5 +7,6 @@
      - [Controles](https://github.com/JoabMendes/cats_vs_cucumbers/wiki/Cats-vs-Cucumbers:-Controlers)
      - [Câmera](https://github.com/JoabMendes/cats_vs_cucumbers/wiki/Cats-vs-Cucumbers:-C%C3%A2mera)
      - [Universo do jogo](https://github.com/JoabMendes/cats_vs_cucumbers/wiki/Cats-vs-Cucumbers:-O-Universo-do-jogo)
+     - [Inimigos](https://github.com/JoabMendes/cats_vs_cucumbers/wiki/Cats-vs-Cucumbers:-Inimigos)
      - [Interfaces](https://github.com/JoabMendes/cats_vs_cucumbers/wiki/Cats-vs-Cucumbers:-Intefaces)
   - [Game Tutorial]()
