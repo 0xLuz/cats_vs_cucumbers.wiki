@@ -59,5 +59,5 @@ Destruíndo pepinos:
 
 ## Evolução de Fases :runner: 
 
-De acordo com o avanço do jogador o número de pepinos aumentam e também sua resistência. Aumentando a necessidade de gerência e controle do jogador para terminar o jogo
+De acordo com o avanço do jogador o número de pepinos diminuem (o que os torna difíceis de serem acertados) e também sua resistência. Aumentando a necessidade de gerência e controle do jogador para terminar o jogo.
 
